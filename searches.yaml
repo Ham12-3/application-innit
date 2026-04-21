@@ -1,0 +1,47 @@
+defaults:
+  location: "United Kingdom"
+  remote_ok: true
+  min_score: 55
+
+searches:
+  - name: "London AI Engineer"
+    queries: ["AI Engineer", "ML Engineer", "Applied AI"]
+    boards: ["greenhouse", "lever", "ashby"]
+  - name: "London Full Stack"
+    queries: ["Full Stack Engineer", "Software Engineer"]
+    boards: ["greenhouse", "lever"]
+  - name: "Graduate 2026"
+    queries: ["Graduate Software Engineer", "Software Engineer Intern", "Engineering Intern 2026"]
+    boards: ["greenhouse", "lever", "ashby"]
+
+# Extra companies to add to DEFAULT_TARGETS in job-hunter (UK-hiring bias).
+# Format: list of [slug, ats, extra_dict]. Each discover run includes these.
+extra_targets:
+  # UK-first fintechs (Greenhouse)
+  - ["monzo", "greenhouse", {}]
+  - ["wise", "greenhouse", {}]
+  - ["gocardless", "greenhouse", {}]
+  - ["deliveroo", "greenhouse", {}]
+  - ["octopusenergy", "greenhouse", {}]
+  - ["bumble", "greenhouse", {}]
+  - ["checkout", "greenhouse", {}]
+  - ["clearbank", "greenhouse", {}]
+  - ["thoughtmachine", "greenhouse", {}]
+  - ["moneybox", "greenhouse", {}]
+  - ["zopa", "greenhouse", {}]
+  - ["graphcore", "greenhouse", {}]
+  - ["trainline", "greenhouse", {}]
+  - ["tessian", "greenhouse", {}]
+  - ["improbable", "greenhouse", {}]
+  # UK / EU AI + devtools (Ashby, Lever)
+  - ["palantir", "lever", {}]
+  - ["cleo-ai", "lever", {}]
+  - ["synthesia", "ashby", {}]
+  - ["elevenlabs", "ashby", {}]
+  - ["poolside", "ashby", {}]
+  - ["mistralai", "ashby", {}]
+  - ["wayve", "ashby", {}]
+  # Large UK employers (Workday)
+  - ["barclays", "workday", {"pod": "wd3", "site": "External"}]
+  - ["natwest", "workday", {"pod": "wd3", "site": "External"}]
+  - ["standardchartered", "workday", {"pod": "wd3", "site": "Careers"}]

@@ -1,0 +1,79 @@
+{
+  "personal": {
+    "first_name": "Abdulhamid",
+    "last_name": "Sonaike",
+    "full_name": "Abdulhamid Sonaike",
+    "email": "mobolaji2309@gmail.com",
+    "phone": "+447731879464",
+    "city": "London",
+    "country": "United Kingdom",
+    "location_city": "London",
+    "location_country": "United Kingdom",
+    "pronouns": "he/him"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/abdulhamid-sonaike",
+    "github": "https://github.com/abdulhamid-sonaike",
+    "portfolio": "https://abdulhamid.dev",
+    "twitter": ""
+  },
+  "work_auth": {
+    "uk_status": "Full right to work in the UK, no sponsorship required. Dependent / spousal visa holder, valid until 2031.",
+    "uk_requires_sponsorship": false,
+    "uk_right_to_work_expiry": "2031",
+    "uk_visa_type": "Dependent / Spousal visa",
+    "us_status": "Not currently authorised, will require sponsorship",
+    "us_requires_sponsorship": true,
+    "eu_status": "Not currently authorised, will require sponsorship",
+    "eu_requires_sponsorship": true,
+    "tier_2_visa": false,
+    "will_need_sponsorship": false
+  },
+  "work_authorization": {
+    "country": "United Kingdom",
+    "status": "Visa holder, authorised to work in the UK until 2031",
+    "requires_sponsorship_now": false,
+    "requires_sponsorship_future": true
+  },
+  "compensation": {
+    "desired_salary_gbp_min": 45000,
+    "desired_salary_gbp_max": 75000,
+    "willing_to_relocate": true
+  },
+  "education": {
+    "school": "Aston University",
+    "degree": "BSc Computer Science",
+    "graduation_year": "2030",
+    "current_year": "1",
+    "prior": "Extended National Diploma in IT, Lewisham College (Distinction)"
+  },
+  "screeners": {
+    "why_this_role": "I build at the intersection of AI and production infrastructure. My strongest wins so far, a 55 percent API latency reduction at Genie AI and an AI storyboard tool (OPSIS AI) with 25 plus active users and a 30,000 plus waitlist, map directly to the work on this team.",
+    "salary_expectation": "Open to discussion, aligned with your published band.",
+    "notice_period": "Available from June 2026 (end of academic year).",
+    "earliest_start": "June 2026",
+    "relocation": "Willing to relocate within the UK. Open to London roles first.",
+    "how_did_you_hear": "Company careers page",
+    "previously_worked_here": "No",
+    "authorised_to_work_uk": "Yes",
+    "need_sponsorship_uk": "No",
+    "visa_status_uk": "Full right to work in the UK until 2031 (Dependent visa holder, no sponsorship required)"
+  },
+  "eeoc": {
+    "gender": "Decline to self-identify",
+    "race": "Decline to self-identify",
+    "veteran": "Decline to self-identify",
+    "disability": "Decline to self-identify",
+    "hispanic_latino": "Decline to self-identify"
+  },
+  "eeo_defaults": {
+    "gender": "Prefer not to say",
+    "ethnicity": "Prefer not to say",
+    "veteran_status": "Prefer not to say",
+    "disability_status": "Prefer not to say"
+  },
+  "files": {
+    "base_cv_path": "./cv_template.md",
+    "generated_cvs_dir": "./applications"
+  }
+}

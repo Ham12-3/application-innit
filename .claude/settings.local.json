@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(.venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(.venv/Scripts/python.exe -m pip install pydantic pydantic-settings pytest)",
+      "Bash(.venv/Scripts/python.exe -m pip install -e . --no-deps)",
+      "Bash(.venv/Scripts/python.exe -m pytest tests/test_state.py -v)",
+      "Bash(.venv/Scripts/python.exe -c \"import json; [print\\(k, '->', type\\(v\\).__name__\\) for k,v in json.load\\(open\\('resume_facts.json'\\)\\).items\\(\\)]\")",
+      "Bash(.venv/Scripts/python.exe -c \"import json; [print\\(k\\) for k in json.load\\(open\\('profile.json'\\)\\).keys\\(\\)]\")",
+      "Bash(.venv/Scripts/python.exe -m pip install typer rich pyyaml httpx beautifulsoup4 lxml)",
+      "Bash(.venv/Scripts/python.exe -m applypilot_abdm.cli init)",
+      "Bash(.venv/Scripts/python.exe -m applypilot_abdm.cli status)",
+      "Bash(.venv/Scripts/python.exe -m pip install anthropic python-docx reportlab markdown fastapi uvicorn jinja2 openpyxl playwright aiohttp pytest-asyncio)",
+      "Bash(wait)",
+      "Bash(.venv/Scripts/python.exe -m playwright install chromium)",
+      "Bash(.venv/Scripts/python.exe -m pytest tests/ -v --tb=short)",
+      "Bash(.venv/Scripts/python.exe -m applypilot_abdm.cli --help)",
+      "Bash(claude --version)",
+      "Bash(claude -p \"Reply with exactly 'pong' and nothing else.\" --output-format text)",
+      "Bash(.venv/Scripts/python.exe -c \"from applypilot_abdm.llm import complete; print\\(complete\\('You answer in one word.', 'Say ready.'\\)\\)\")",
+      "Bash(.venv/Scripts/python.exe -m applypilot_abdm.cli run --stage enrich)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli status)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli run --stage score)",
+      "Bash(.venv/Scripts/python -c ' *)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli run --stage tailor --min-score 55)",
+      "Bash(tee tailor.log)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli run --stage discover)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli run --stage enrich)",
+      "Bash(tee enrich.log)",
+      "Bash(tee tailor2.log)",
+      "Bash(.venv/Scripts/python -m applypilot_abdm.cli run --stage cover)",
+      "Bash(tee cover.log)"
+    ]
+  }
+}

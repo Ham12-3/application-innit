@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head><title>Example Greenhouse Form</title></head>
+<body>
+  <h1>Apply for Software Engineer, Intern</h1>
+  <form id="application_form" method="post" enctype="multipart/form-data">
+    <label for="first_name">First name *</label>
+    <input id="first_name" name="job_application[first_name]" required>
+
+    <label for="last_name">Last name *</label>
+    <input id="last_name" name="job_application[last_name]" required>
+
+    <label for="email">Email *</label>
+    <input id="email" name="job_application[email]" type="email" required>
+
+    <label for="phone">Phone</label>
+    <input id="phone" name="job_application[phone]" type="tel">
+
+    <label for="linkedin_profile">LinkedIn URL</label>
+    <input id="linkedin_profile" name="job_application[linkedin_url]">
+
+    <label for="website">Website / portfolio</label>
+    <input id="website" name="job_application[website]">
+
+    <label for="resume">Resume / CV *</label>
+    <input id="resume" type="file" name="job_application[resume]" required>
+
+    <label for="cover_letter">Cover letter</label>
+    <input id="cover_letter" type="file" name="job_application[cover_letter]">
+
+    <button type="submit">Submit application</button>
+  </form>
+</body>
+</html>

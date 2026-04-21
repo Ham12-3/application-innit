@@ -1,0 +1,93 @@
+/* ApplyPilot — Operator tokens */
+:root {
+  /* Surfaces */
+  --c-paper:      oklch(97.8% 0.004 60);
+  --c-paper-2:    oklch(96.0% 0.004 60);
+  --c-paper-3:    oklch(94.0% 0.005 60);
+
+  --c-ink:        oklch(18.0% 0.010 60);
+  --c-ink-2:      oklch(32.0% 0.010 60);
+  --c-ink-3:      oklch(45.0% 0.010 60);
+  --c-ink-4:      oklch(58.0% 0.008 60);
+  --c-ink-5:      oklch(72.0% 0.006 60);
+  --c-ink-6:      oklch(85.0% 0.004 60);
+
+  --c-rule:       oklch(82.0% 0.006 60);
+  --c-rule-soft:  oklch(90.0% 0.005 60);
+
+  /* Accent — one single warm red-orange (not yellow amber) */
+  --c-accent:     oklch(60.0% 0.210 30);
+  --c-on-accent:  oklch(98.0% 0.003 60);
+
+  /* Semantic */
+  --c-ok:         oklch(55.0% 0.140 145);
+  --c-ok-dim:     oklch(95.0% 0.030 145);
+  --c-warn:       oklch(62.0% 0.140 75);
+  --c-warn-dim:   oklch(95.5% 0.030 75);
+  --c-err:        oklch(55.0% 0.200 25);
+  --c-err-dim:    oklch(95.5% 0.030 25);
+
+  /* Mapped roles */
+  --bg:       var(--c-paper);
+  --bg-sunk:  var(--c-paper-2);
+  --bg-deep:  var(--c-paper-3);
+  --fg:       var(--c-ink);
+  --fg-inv:   var(--c-paper);
+  --fg-mute:  var(--c-ink-2);
+  --fg-dim:   var(--c-ink-3);
+  --fg-faint: var(--c-ink-4);
+  --rule:       var(--c-rule);
+  --rule-soft:  var(--c-rule-soft);
+  --accent:     var(--c-accent);
+  --on-accent:  var(--c-on-accent);
+
+  /* Type */
+  --f-mono: var(--font-jetbrains-mono, 'JetBrains Mono'), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --f-sans: var(--font-inter, 'Inter'), system-ui, -apple-system, sans-serif;
+
+  --t-micro: 10px;
+  --t-xs:   11px;
+  --t-sm:   12px;
+  --t-base: 13px;
+  --t-md:   14px;
+  --t-lg:   17px;
+  --t-xl:   22px;
+  --t-2xl:  28px;
+  --t-3xl:  34px;
+  --t-4xl:  44px;
+  --t-5xl:  72px;
+
+  /* Motion */
+  --dur-1: 80ms;
+  --dur-2: 150ms;
+  --dur-3: 240ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="dark"] {
+  --c-paper:    oklch(14.0% 0.006 60);
+  --c-paper-2:  oklch(18.0% 0.006 60);
+  --c-paper-3:  oklch(22.0% 0.006 60);
+
+  --c-ink:      oklch(95.0% 0.004 60);
+  --c-ink-2:    oklch(82.0% 0.005 60);
+  --c-ink-3:    oklch(68.0% 0.005 60);
+  --c-ink-4:    oklch(52.0% 0.005 60);
+  --c-ink-5:    oklch(38.0% 0.005 60);
+  --c-ink-6:    oklch(26.0% 0.005 60);
+
+  --c-rule:       oklch(32.0% 0.008 60);
+  --c-rule-soft:  oklch(24.0% 0.008 60);
+
+  --c-accent:     oklch(68.0% 0.200 30);
+  --c-on-accent:  oklch(14.0% 0.010 30);
+
+  --c-ok:       oklch(72.0% 0.140 145);
+  --c-ok-dim:   oklch(22.0% 0.040 145);
+  --c-warn:     oklch(76.0% 0.130 75);
+  --c-warn-dim: oklch(22.0% 0.040 75);
+  --c-err:      oklch(70.0% 0.190 25);
+  --c-err-dim:  oklch(22.0% 0.040 25);
+
+  --fg-inv: var(--c-ink);
+}

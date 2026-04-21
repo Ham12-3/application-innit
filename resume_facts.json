@@ -1,0 +1,110 @@
+{
+  "_comment": "Immutable truth for the tailor stage. Every company, date, metric, and skill claimed in any generated CV must appear verbatim here. Reconstructed from the build prompt Section 0.",
+  "name": "Abdulhamid Sonaike",
+  "email": "mobolaji2309@gmail.com",
+  "location": "London, United Kingdom",
+  "portfolio": "https://abdulhamid.dev",
+  "linkedin": "https://linkedin.com/in/abdulhamid-sonaike",
+  "github": "https://github.com/abdulhamid-sonaike",
+  "work_authorization": "UK visa valid until 2031, authorised to work anywhere in the UK",
+
+  "roles": [
+    {
+      "id": "genie_ai",
+      "title": "Full Stack Engineer",
+      "company": "Genie AI",
+      "location": "Toronto",
+      "start": "2025-09",
+      "end": "2026-01",
+      "bullets": [
+        "Reduced API response time from 420ms to 190ms (55% faster) using async Node.js/Express.js, NestJS, and database indexing",
+        "Improved system reliability to 99.7% by building middleware for auth, rate limiting, and error handling",
+        "Built RESTful APIs serving production traffic"
+      ],
+      "stack": ["Node.js", "Express.js", "NestJS", "PostgreSQL", "TypeScript"]
+    },
+    {
+      "id": "opsis_ai",
+      "title": "AI Engineer",
+      "company": "Opsis AI",
+      "location": "London",
+      "start": "2025-07",
+      "end": "2025-09",
+      "bullets": [
+        "Led an AI assistant for 2D/3D storyboard creation using Python, FastAPI, and LangChain",
+        "Grew the waitlist to 30,000+ users with 25+ active users on the product",
+        "Saved users 4-5 hours per project through automated storyboard generation"
+      ],
+      "stack": ["Python", "FastAPI", "LangChain", "OpenAI API"]
+    },
+    {
+      "id": "lotus_bpm",
+      "title": "Full Stack Engineer",
+      "company": "Lotus BPM AI Services",
+      "location": "Remote",
+      "start": "2025-01",
+      "end": "2025-08",
+      "bullets": [
+        "Built AI Docs Copilot with Next.js, Node.js/Express, OpenAI, Claude, Stripe, and LangChain",
+        "Delivered 70% faster learning outcomes for students using AI-assisted documentation"
+      ],
+      "stack": ["Next.js", "Node.js", "Express.js", "OpenAI API", "Anthropic API", "Stripe", "LangChain"]
+    },
+    {
+      "id": "ostc",
+      "title": "Software Engineer",
+      "company": "Open Source Technology Community",
+      "location": "London",
+      "start": "2024-01",
+      "end": "2024-12",
+      "bullets": [
+        "Contributed to open source projects and community engineering initiatives"
+      ],
+      "stack": []
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Aston University",
+      "qualification": "BSc Computer Science",
+      "start": "2026",
+      "end": "2030",
+      "notes": ""
+    },
+    {
+      "institution": "Lewisham College",
+      "qualification": "Extended National Diploma in IT",
+      "start": "2023-10",
+      "end": "2025-06",
+      "notes": "Distinction"
+    }
+  ],
+
+  "certifications": [
+    "AWS Certified Developer Associate",
+    "Stanford ML Distinction Certificate",
+    "Microsoft Azure Fundamentals",
+    "Barclays Finance Technology programme"
+  ],
+
+  "projects": [
+    {
+      "name": "Fiberplane + Cloudflare hackathon",
+      "outcome": "3rd place",
+      "description": ""
+    },
+    {
+      "name": "Technical writing community",
+      "outcome": "8,000+ followers, 20+ articles published",
+      "description": ""
+    }
+  ],
+
+  "skills": {
+    "languages": ["Python", "JavaScript", "TypeScript", "Java", "C#", "Go", "Rust"],
+    "frameworks": ["FastAPI", "Next.js", "React", "Node.js", "Express.js", "NestJS", ".NET"],
+    "ai_ml": ["LangChain", "OpenAI API", "Anthropic API", "Whisper", "vector databases"],
+    "cloud": ["AWS", "EC2", "S3", "RDS", "Lambda", "Azure", "Docker", "PostgreSQL", "CI/CD"]
+  }
+}

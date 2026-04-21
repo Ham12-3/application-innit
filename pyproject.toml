@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "applypilot-abdm"
+version = "0.1.0"
+description = "Autonomous job application pipeline for Abdulhamid Sonaike."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Abdulhamid Sonaike", email = "mobolaji2309@gmail.com" }]
+license = { text = "MIT" }
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.7",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "anthropic>=0.40",
+    "playwright>=1.44",
+    "python-docx>=1.1",
+    "reportlab>=4.1",
+    "markdown>=3.6",
+    "pyyaml>=6.0",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.2",
+    "fastapi>=0.111",
+    "uvicorn>=0.30",
+    "jinja2>=3.1",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "aiohttp>=3.9",
+]
+
+[project.scripts]
+applypilot-abdm = "applypilot_abdm.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/applypilot_abdm"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

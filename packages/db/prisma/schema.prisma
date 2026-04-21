@@ -1,0 +1,90 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id            String          @id @default(cuid())
+  email         String          @unique
+  passwordHash  String
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+  profile       Profile?
+  searchConfigs SearchConfig[]
+  applications  Application[]
+}
+
+model Profile {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  user           User     @relation(fields: [userId], references: [id])
+  fullName       String?
+  phone          String?
+  baseCvText     String   @db.Text
+  skills         String[]
+  experience     String   @db.Text
+  additionalInfo String?  @db.Text
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model SearchConfig {
+  id                 String   @id @default(cuid())
+  userId             String
+  user               User     @relation(fields: [userId], references: [id])
+  query              String
+  location           String?
+  jobBoards          String[]
+  minScoreThreshold  Int      @default(70)
+  isActive           Boolean  @default(true)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
+
+model Job {
+  id           String        @id @default(cuid())
+  externalId   String        @unique // ID from the job board
+  title        String
+  company      String
+  location     String?
+  description  String        @db.Text
+  url          String
+  source       String        // e.g., 'Greenhouse', 'Lever'
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  applications Application[]
+}
+
+enum ApplicationStatus {
+  DISCOVERED
+  ENRICHED
+  SCORED
+  TAILORED
+  APPLIED
+  FAILED
+  SKIPPED
+}
+
+model Application {
+  id                 String            @id @default(cuid())
+  userId             String
+  user               User              @relation(fields: [userId], references: [id])
+  jobId              String
+  job                Job               @relation(fields: [jobId], references: [id])
+  status             ApplicationStatus @default(DISCOVERED)
+  score              Int?
+  scoreReasoning     String?           @db.Text
+  tailoredCvPath     String?
+  tailoredCoverPath  String?
+  failureReason      String?           @db.Text
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+
+  @@unique([userId, jobId])
+}
